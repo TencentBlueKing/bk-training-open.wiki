@@ -163,11 +163,8 @@ git pull blueking-train
     git add .
     git commit -m bugfix:xxxxxxxxxxxxx
     ```
-# 三、项目管理
-1. 会议小结————周一至周五每晚七点
-2. 项目成员需每天在共享文档写日报总结
 
-# 四、日报系统
+# 三、日报系统
 
 ## 1. 每日小结
 
@@ -203,7 +200,7 @@ git pull blueking-train
    3. 每天晚上8点邮件提醒用户进行今天的总结
 
 
-# 五、学习资料
+# 四、学习资料
 
 1. 在线课程[【蓝鲸开课】2020秋季蓝鲸基础开发实战课程-学习视频教程-腾讯课堂 (qq.com)](https://ke.qq.com/course/3030664?taid=10315536490446472)
 
