@@ -78,6 +78,7 @@ git pull blueking-train
    浏览器访问[index (bktencent.com)](http://dev.paas-edu.bktencent.com:8080/) 点击发送get,post请求
 
    ![image-20210905115040095](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210905115040095.png)
+
 # 二、开发须知
 
 ## 1. 开发模式----基于PR的开发模式
@@ -162,7 +163,8 @@ git pull blueking-train
     git add .
     git commit -m bugfix:xxxxxxxxxxxxx
     ```
-# 三、日报系统
+# 三、开发须知
+# 四、日报系统
 
 ## 1. 每日小结
 
