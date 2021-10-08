@@ -1,1 +1,1 @@
-Welcome to the bk-training-open wiki!
+# 首页
