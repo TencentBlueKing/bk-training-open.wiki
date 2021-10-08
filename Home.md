@@ -6,7 +6,7 @@
 
 项目主仓库将开源项目代码 fork 到个人仓库，完成后就可以在个人项目下查看该开源项目代码了
 
-![image-20210916100114301](static/images/image-20210916100114301.png)
+![image-20210916100114301](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210916100114301.png)
 
 
 
@@ -62,7 +62,7 @@ git pull blueking-train
    ```
 
 5. 浏览器打开http://dev.paas-edu.bktencent.com:8000 测试get请求和post请求是否发送成功
-   ![image-20210905115040095](static/images/image-20210905115040095.png)
+   ![image-20210905115040095](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210905115040095.png)
 
 6. 本地运行bkui，检测跨域配置
 
@@ -77,7 +77,7 @@ git pull blueking-train
 
    浏览器访问[index (bktencent.com)](http://dev.paas-edu.bktencent.com:8080/) 点击发送get,post请求
 
-   ![image-20210905115040095](static/images/image-20210905115040095.png)
+   ![image-20210905115040095](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210905115040095.png)
 
 # 二、预期功能
 
@@ -88,25 +88,25 @@ git pull blueking-train
       <1> 如果日期为当前日期，点击保存日报，日报保存到数据库，日报状态变为已保存
       <2> 如果日期为之前的日期，点击保存日报，用户可选择仅保存或者保存并且发送邮件通知
 
-   ![img](static/images/tapd_10101831_base64_1630589780_86.png)
+   ![img](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/tapd_10101831_base64_1630589780_86.png)
 
 ## 2. 我的组
 
    1. 新建组,点击弹窗
-      ![img](static/images/tapd_10101831_base64_1630635315_92.png)
+      ![img](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/tapd_10101831_base64_1630635315_92.png)
    2. 编辑基本信息，修改组的管理员和名称
    3. 创建日报模板，使用输入框，多个内容以“,”分隔,
       例如创建模板---今日总结 明日计划 感想 ，则在输入框输入(今日总结,明日计划,感想）
-      ![img](static/images/tapd_10101831_base64_1630635922_50.png)
+      ![img](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/tapd_10101831_base64_1630635922_50.png)
    4. 添加成员
-      ![img](static/images/tapd_10101831_base64_1630633558_64.png)
+      ![img](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/tapd_10101831_base64_1630633558_64.png)
 
 ## 3. 每日小结查看
 
    1. 显示用户所在的组，点击对应组展开对应的成员列表
    2. 点击组旁边的日期按钮，切换到日报维度为日期，点击对应日期，显示某一天组内所有成员的工作总结
 
-   ![img](static/images/tapd_10101831_base64_1630639068_25.png)
+   ![img](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/tapd_10101831_base64_1630639068_25.png)
 
 ## 4. 定时任务
 
@@ -118,7 +118,7 @@ git pull blueking-train
 
 ## 1. 开发模式----基于PR的开发模式
 
-   ![flow](static/images/flow.png)
+   ![flow](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/flow.png)
 
    1. 开发前，首先git pull 项目主仓库下拉最新代码
 
@@ -127,7 +127,7 @@ git pull blueking-train
       ```
 
    2. 然后基于自己要开发的分支新建分支进行开发
-      ![image-20210916100632358](static/images/image-20210916100632358.png)
+      ![image-20210916100632358](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210916100632358.png)
 
    3. 开发完成后,提交代码到自己的个人仓库
 
@@ -138,8 +138,8 @@ git pull blueking-train
       ```
 
    4. 打开自己的github,提PR(Pull requests)
-      ![image-20210916101813739](static/images/image-20210916101813739.png)
-      ![image-20210916101056595](static/images/image-20210916101056595.png)
+      ![image-20210916101813739](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210916101813739.png)
+      ![image-20210916101056595](https://github.com/TencentBlueKing/bk-training-open/blob/master/static/images/image-20210916101056595.png)
 
    5. 提交pr之后，主仓库负责人进行提交代码的review，通过则合入开发分支
 
