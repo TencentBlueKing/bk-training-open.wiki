@@ -2,7 +2,7 @@
 
 ## 1. 从主仓库fork代码到自己的个人仓库
 
-![image-20210904185418586](static/images/image-20210904185137806.png)
+![image-20210904185418586](https://github.com/TencentBlueKing/bk-training-open/tree/master/static/images/image-20210904185137806.png)
 
 项目主仓库将开源项目代码 fork 到个人仓库，完成后就可以在个人项目下查看该开源项目代码了
 
