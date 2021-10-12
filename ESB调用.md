@@ -15,5 +15,5 @@ kwargs = {
   
 }
 
-result = client.tof.send_mail(kwargs)
+result = client.cmsi.send_mail(kwargs)
 ```
