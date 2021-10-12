@@ -3,8 +3,17 @@ API文档：https://paas-edu.bktencent.com/esb/api_docs/system/
 ```
 from blueking.component.shortcuts import get_client_by_request, get_client_by_user
 
-# ESB接口调用默认需要提供登录态，如果不提供，则需要申请ESB开启白名单
+# 在view视图可以获取到request对象时
+client = get_client_by_request(request)
+
+
+# 在celery异步任务中调用接口，可以使用，如果不提供bk_token,则需要为自己的应用开启ESB白名单
 client = get_client_by_user(user="xxx",**{"bk_token":"xxxx"})
 
-client.cmsi.send_mail(receiver="wheelwang",title="邮件测试",content="测试内容")
+# 组件API请求参数
+kwargs = {
+  
+}
+
+result = client.tof.send_mail(kwargs)
 ```
