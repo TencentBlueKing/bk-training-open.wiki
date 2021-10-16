@@ -15,5 +15,6 @@ kwargs = {
   
 }
 
+# api为/api/c/compapi/cmsi/send_mail/，则可以通过clent.cmsi.send_mail调用，其他API参考此例
 result = client.cmsi.send_mail(kwargs)
 ```
