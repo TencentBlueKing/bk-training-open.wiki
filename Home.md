@@ -221,11 +221,13 @@ git pull blueking-train
 ### 1. 获取开发者账号
 本日报系统需要使用蓝鲸开发者账号登陆，获取步骤如下
 
-1. 扫描下方二维码加入联合开发项目群
-2. 查看群公告填写申请账号问卷调查
-3. 等待账号开通成为蓝鲸开发者
-   ![image](https://user-images.githubusercontent.com/43358330/165715484-529d2600-e20d-475d-8937-3c4c37d275dd.png)
-入群暗号：高校项目
+  1. 扫描下方二维码加入联合开发项目群
+  2. 查看群公告填写申请账号问卷调查
+  3. 等待账号开通成为蓝鲸开发者
+
+    ![image](https://user-images.githubusercontent.com/43358330/165715484-529d2600-e20d-475d-8937-3c4c37d275dd.png)
+
+  入群暗号：高校项目
 
 
 ### 2. 日报平台地址：[蓝鲸日报平台](https://apps.paas-edu.bktencent.com/bk-daily-open-v3/)
@@ -241,40 +243,48 @@ git pull blueking-train
 ![image](https://user-images.githubusercontent.com/43358330/165715637-6c027092-a9d9-4f37-9b10-1c240a6b06d8.png)
 
 ### 4. 管理员主动添加成员
+
 ![image](https://user-images.githubusercontent.com/43358330/165715664-0a1b9ff7-a81f-4746-a366-93ae09ff5611.png)
 
 ### 5. 申请加入其他人创建的组（需要管理员同意）
 
 申请加入小组：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715686-abb3e9d9-653b-40a3-acf7-7972b712af4a.png)
 
 管理员审批入组请求：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715717-d94a8082-8ee5-4891-a1a2-350f41547721.png)
 
 ### 6. 日报查看
 
 在日报查看页面可以查看所有人的日报，可以按照日期或者成员查看
+
 ![image](https://user-images.githubusercontent.com/43358330/165715737-419f5bca-454e-402b-95d0-daa046884404.png)
 
 ### 7. 写日报
 
 写日报是本系统中重要的功能
+
 ![image](https://user-images.githubusercontent.com/43358330/165715755-edfab31e-213e-4eae-88be-cc720e1f6652.png)
 
 ### 8. 请假
 
 点击填写日报页面的请假管理可以打开请假面板
+
 ![image](https://user-images.githubusercontent.com/43358330/165715777-fad09fe8-bf0b-4eb4-9f23-8ad153300231.png)
 
 在请假面板中可以：
 
 1. 查看所有人的请假信息
 2. 删除 / 修改自己未来的请假信息（过期的请假不可修改）
+
    ![image](https://user-images.githubusercontent.com/43358330/165715824-5b012f79-56a8-4ad2-8aa2-b451c4b359eb.png)
 
 ### 9. 时间安排
 
 我们设计时间安排页面的目的是方便管理员了解各个成员可以投入到开发的时间，方便分配任务，以免一周十门课还被安排了非常重的任务。
+
 ![image](https://user-images.githubusercontent.com/43358330/165715849-186334a0-7329-433d-a193-c9b2a7726cfa.png)
 
 
@@ -283,23 +293,29 @@ git pull blueking-train
 ### 1. 日报填写
 
 旧版：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715084-610c20c4-7ddd-49ec-88c4-1d45c29f5740.png)
 
 新版：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715162-69417225-f853-4ffd-9215-fce08412ad06.png)
 
 ### 2. 日报查看
 
 旧版：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715197-7c6e8c0d-5946-47be-aa36-b5ad41eb9d63.png)
 
 新版：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715229-b54d41d5-6fe9-4f21-b71e-0ca19ac18fc2.png)
 
 ### 3. 我的小组
 
 旧版：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715262-b0a3c138-c6c9-4df3-a8e7-6f3a86331d70.png)
 
 新版：
+
 ![image](https://user-images.githubusercontent.com/43358330/165715286-3c80d513-6a81-48ba-b0c8-38a32f3b32c7.png)
