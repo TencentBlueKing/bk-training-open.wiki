@@ -225,7 +225,7 @@ git pull blueking-train
   2. 查看群公告填写申请账号问卷调查
   3. 等待账号开通成为蓝鲸开发者
 
-    ![image](https://user-images.githubusercontent.com/43358330/165715484-529d2600-e20d-475d-8937-3c4c37d275dd.png)
+![image](https://user-images.githubusercontent.com/43358330/165715484-529d2600-e20d-475d-8937-3c4c37d275dd.png)
 
   入群暗号：高校项目
 
