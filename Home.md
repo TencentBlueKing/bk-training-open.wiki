@@ -215,3 +215,7 @@ git pull blueking-train
 
 6. vue语法[介绍 — Vue.js (vuejs.org)](https://cn.vuejs.org/v2/guide/)
 
+# 五、其他文档
+1. [日报系统使用指南](https://wiki.incv.net/doc/286)
+
+2. [日报平台新旧界面对比](https://wiki.incv.net/doc/209)
